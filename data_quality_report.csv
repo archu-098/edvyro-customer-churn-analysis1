@@ -1,0 +1,12 @@
+,data_type,missing_values,missing_percentage,unique_values
+CustomerID,str,0,0.0,15
+Gender,str,0,0.0,2
+Age,int64,0,0.0,15
+TenureMonths,int64,0,0.0,15
+SubscriptionType,str,0,0.0,3
+MonthlyCharges,float64,0,0.0,3
+TotalCharges,float64,0,0.0,15
+ContractType,str,0,0.0,3
+SupportTickets,int64,0,0.0,7
+PaymentMethod,str,0,0.0,4
+Churn,str,0,0.0,2
